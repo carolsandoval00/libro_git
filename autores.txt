@@ -1,2 +1,4 @@
 Nombre: Carol 
 Email: carol.sandoval025@gmail.com
+Nombre: Carol Sandoval
+Email: carol.sandoval025@gmail.com
